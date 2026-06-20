@@ -1,0 +1,46 @@
+import { SignUp } from "@clerk/nextjs"
+import { AuthPageLayout } from "@/components/auth/auth-page-layout"
+
+export default function SignUpPage() {
+  return (
+    <AuthPageLayout>
+      <SignUp
+        appearance={{
+          variables: {
+            colorBackground: "#1c1c1c",
+            colorForeground: "#fff",
+            colorInput: "#252525",
+            colorInputForeground: "#fff",
+            colorBorder: "#333",
+            colorPrimary: "#00D4D4",
+            colorMuted: "#252525",
+            colorMutedForeground: "#888",
+            colorDanger: "#ff4d4f",
+            colorSuccess: "#34d399",
+            colorWarning: "#fbbf24",
+            borderRadius: "8px",
+            fontFamily: "var(--font-inter)",
+            fontFamilyButtons: "var(--font-inter)",
+          },
+          elements: {
+            card: "rounded-2xl p-10 shadow-none",
+            headerTitle: "text-[22px] font-bold text-center text-white",
+            headerSubtitle: "text-[13px] text-center mt-1.5",
+            socialButtonsBlockButton:
+              "h-[46px] rounded-lg border text-sm font-medium justify-start gap-3 pl-3",
+            socialButtonsBlockButtonText: "font-medium",
+            dividerLine: "bg-[#2a2a2a]",
+            dividerText: "text-xs",
+            formFieldLabel: "text-[13px] font-medium mb-2 text-white",
+            formFieldInput:
+              "h-[46px] rounded-lg border px-4 text-sm text-white placeholder:text-[#555]",
+            formButtonPrimary:
+              "h-[50px] w-full rounded-lg text-[15px] font-bold text-[#0a1a1a]",
+            footer: "text-center",
+            footerItem: "text-center",
+          },
+        }}
+      />
+    </AuthPageLayout>
+  )
+}
