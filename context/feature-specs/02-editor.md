@@ -23,7 +23,7 @@ Requirements:
 -sidebar should float above the editor caanvas
 -opening it should not push the page content
 -slides in from the left
--accepts `isOpen` prop
+-accepts `isOpen` and `isClose` props
 - header with `Projects` title + close button
 -shadcn `Tabs`:
  - My Porjects
